@@ -1,8 +1,10 @@
-# LOW LEDGER
+# LOW LEDGER: lowest total wins the trick and every point under attacks - 12 stall-keepers x 3 phases, 88 cards, 96 medals, 12 relics, 4 modes
 
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![make.fun bounty](https://img.shields.io/badge/make.fun-best--card--game-orange)
-![No build step](https://img.shields.io/badge/build-none-blue)
+[![make.fun \u00b7 best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/israeladewumi/low-ledger-makefun/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/israeladewumi/low-ledger-makefun/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+
+Entered in the make.fun bounty "Make the best card game" (best-card-game-20261218-0000).
 
 Lowest total wins the trick, and every point under attacks.
 
